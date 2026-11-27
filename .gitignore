@@ -1,0 +1,19 @@
+Secret encryption key
+secret.key
+Database files
+*.db
+*.sqlite
+*.sqlite3
+Python cache
+pycache/
+pycache/
+*.py[cod]
+Environment variables and virtual environments
+.env
+.venv/
+venv/
+IDE files
+.vscode/
+.idea/
+Runtime attachments
+attachments_storage/
